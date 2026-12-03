@@ -4,7 +4,13 @@ Modeltri converts static GLB 2.0 models with embedded textures, vertex colors, o
 
 ## Install
 
-Until the package is published on PyPI, install the pinned GitHub version (requires Git):
+Install from [PyPI](https://pypi.org/project/modeltri/):
+
+```sh
+python -m pip install modeltri
+```
+
+Alternatively, install the pinned GitHub version (requires Git):
 
 ```sh
 python -m pip install "modeltri @ git+https://github.com/Eloy3FS/modeltri.git@v0.2.2"
