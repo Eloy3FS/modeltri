@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modeltri"
+version = "0.2.2"
+description = "Convert textured GLB models to multicolor 3MF for 3D printing."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/modeltri/data/FILAMENTMIXER-LICENSE.txt"]
+keywords = ["3mf", "glb", "orcaslicer", "fullspectrum", "3d-printing", "multicolor"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "Pillow>=10"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
+
+[project.urls]
+Homepage = "https://github.com/Eloy3FS/modeltri"
+Issues = "https://github.com/Eloy3FS/modeltri/issues"
+
+[project.scripts]
+modeltri = "modeltri.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+modeltri = ["data/*.npz", "data/*.txt"]
